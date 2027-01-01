@@ -5,12 +5,6 @@
   Kubernetes 환경에서 장애 복구 흐름을 구현하고, 배포와 반복 운영 작업을 자동화합니다.
 </p>
 
-<p align="center">
-  <a href="https://github.com/HANSONGYI1218"><img alt="GitHub 프로필" height="27" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="mailto:hhan1218@naver.com"><img alt="이메일 보내기" height="27" src="https://img.shields.io/badge/Email-176A54?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-  <a href="https://github.com/DevOops-Team"><img alt="DevOops 팀 저장소" height="27" src="https://img.shields.io/badge/DevOops-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"></a>
-</p>
-
 ## 🚀 현대오토에버 팀 프로젝트
 
 ### 1차 · OpenStack 기반 VDI DevOps 플랫폼
