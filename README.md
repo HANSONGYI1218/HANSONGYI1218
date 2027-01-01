@@ -40,6 +40,7 @@ OpenStack으로 가상 데스크톱을 제공하고, Kubernetes에서 포털을 
 | 프로젝트 | 설명 | 저장소 |
 | --- | --- | --- |
 | **DevOops! · GPU Failover** | 현대오토에버 팀 프로젝트. AWS EKS 기반 GPU 학습 장애 복구와 운영 자동화 | [팀 저장소](https://github.com/DevOops-Team) · [K8s](https://github.com/DevOops-Team/K8s) · [GitOps](https://github.com/DevOops-Team/Gitops) · [IaC](https://github.com/DevOops-Team/IaC) |
+| **OpenStack VDI DevOps 플랫폼 · 1차** | 현대오토에버 팀 프로젝트. 온프레미스 VDI의 Jenkins CI, 이미지 기동 검증, GitOps 운영 승격 | [백엔드 저장소](https://github.com/DevOops-Team/devoops-backend) · [Jenkinsfile](https://github.com/DevOops-Team/devoops-backend/blob/main/Jenkinsfile) |
 | **알림톡 데이터 자동화** | 예약 엑셀의 날짜와 열 형식을 통일하고, 취소·중복 데이터를 걸러 카카오 알림톡 발송용 포맷으로 변환 | [kakao-alimtalk](https://github.com/HANSONGYI1218/kakao-alimtalk) |
 | **퍼디즈 · Furdiz 서버** | 보호동물 임시보호 매칭 서비스의 API와 데이터 처리 | [Backend](https://github.com/HANSONGYI1218/pet-postering-server-app) |
 | **한번 · HanBun 서버** | 한국기술교육대학교 학생들의 즉석 모임과 실시간 채팅을 지원하는 서버 | [Thunder-Server](https://github.com/Koreatech-Thunder/Thunder-Server) |
