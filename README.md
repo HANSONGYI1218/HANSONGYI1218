@@ -13,14 +13,17 @@
 
 ## 🚀 현대오토에버 팀 프로젝트
 
-### 1차 · AutoTrace | 컨테이너 배포 자동화
+### 1차 · OpenStack 기반 VDI DevOps 플랫폼
 
-자동차 고장 진단 코드(DTC)의 등록·변경과 조회 서비스를 분리한 프로젝트입니다. [AutoTrace 저장소](https://github.com/HANSONGYI1218/autoever-autotrace)
+OpenStack으로 가상 데스크톱을 제공하고, Kubernetes에서 포털을 운영한 온프레미스 VDI 팀 프로젝트입니다. 서비스 배포와 장애 대응 흐름을 검증했습니다. [백엔드 저장소](https://github.com/DevOops-Team/devoops-backend) · [Jenkinsfile](https://github.com/DevOops-Team/devoops-backend/blob/main/Jenkinsfile)
 
 **기여한 부분**
 
-- **이미지 빌드 자동화** · GitHub Actions와 Docker Buildx로 AMD64·ARM64 컨테이너 이미지를 빌드하고 Docker Hub에 게시하는 워크플로를 구성했습니다. [GitHub Actions 워크플로](https://github.com/HANSONGYI1218/autoever-autotrace/tree/main/.github/workflows)
-- **Kubernetes 배포와 영속 스토리지** · 서비스 배포 설정, Ingress, 헬스 체크를 구성하고 MariaDB·MongoDB의 데이터를 NFS CSI 기반 볼륨에 저장하도록 구성했습니다. [Kubernetes 매니페스트](https://github.com/HANSONGYI1218/autoever-autotrace/tree/main/k8s)
+- **Jenkins CI 구축** · CollabOps의 변경을 GitHub 미러를 통해 받아 서비스별 테스트, Docker 이미지 빌드, Trivy 보안 검사, GHCR 게시를 자동화했습니다.
+- **배포 전 기동 검증** · 격리된 환경에서 임시 MongoDB와 OpenStack 대체 서버를 연결해 컨테이너를 실행하고, 헬스체크와 인증 응답을 확인하도록 구성했습니다.
+- **운영 승격 검증** · 승인 후 Jenkins가 스테이징 이미지의 digest를 조회하고 이미지의 소스가 main과 일치할 때만 운영 매니페스트를 갱신하도록 구성했습니다. 실제 배포는 Argo CD가 담당하는 GitOps 흐름으로 연결했습니다.
+
+**성과** · 운영 배포용 이미지의 재빌드 단계를 없애고, 배포 버전과 롤백에 사용할 이미지를 Git에서 digest로 추적할 수 있게 했습니다.
 
 ### 2차 · DevOops! | GPU Failover
 
